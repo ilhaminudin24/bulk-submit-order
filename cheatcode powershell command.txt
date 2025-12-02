@@ -1,0 +1,13 @@
+0.1 cek payload dan nomor yang dihasilkan benar
+python runner.py --config config.json --dry-run
+
+0.2 cek koneksi ke endpoint (tanpa kirim payload besar, tanpa create order)
+python runner.py --config config.json --check-connection
+
+1. Test Mode (hanya kirim 1 request, tidak commit data)
+python runner.py --config config.json --test
+
+2. Run Full Mode (mengirim SEMUA order sesuai config)
+python runner.py --config config.json
+
+

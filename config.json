@@ -1,0 +1,16 @@
+{
+    "url": "https://couture.dfi-ikea.co.id:12048/UAT236/api/k3/eCom/v1.0/dfeCommOrders?$expand=dfeCommOrderLines,dfeCommOrderServices,dfeCommServiceOrderItems,dfeCommPayments",
+    "username": "MVBC_Service",
+    "password": "P@ssw0rd90!",
+    "domain": "DFIIKID",
+    "company": "Store 236",
+    "timeout": 30,
+    "retries": 3,
+    "backoff": 2,
+    "delay": 0.5,
+    "payload": "payload.json",
+    "start": 20001,
+    "count": 10,
+    "log_file": "logs.jsonl",
+    "verify_tls": false
+}

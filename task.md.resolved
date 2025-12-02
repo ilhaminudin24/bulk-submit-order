@@ -1,0 +1,35 @@
+# Bulk NTLM Runner - Implementation Tasks
+
+## Planning
+- [/] Create project structure and task breakdown
+- [ ] Design CLI argument parser with all required flags
+- [ ] Design JSON template replacement mechanism
+- [ ] Design retry and backoff strategy
+
+## Implementation
+- [ ] Implement core `runner.py` script
+  - [ ] CLI argument parsing with argparse
+  - [ ] Environment variable handling
+  - [ ] JSON template loading and validation
+  - [ ] Placeholder replacement logic
+  - [ ] NTLM authentication setup
+  - [ ] Request sending with retry logic
+  - [ ] Exponential backoff implementation
+  - [ ] JSONL logging mechanism
+  - [ ] Progress reporting and summary
+  - [ ] Error handling and exit codes
+  - [ ] Dry-run and preview modes
+  - [ ] Test mode functionality
+
+## Deliverables
+- [ ] Create `runner.py` with full implementation
+- [ ] Create `payload.json` template example
+- [ ] Create comprehensive `README.md`
+- [ ] Create test validation script/instructions
+
+## Verification
+- [ ] Test dry-run and preview modes
+- [ ] Validate JSON template parsing
+- [ ] Test error handling scenarios
+- [ ] Verify logging output format
+- [ ] Create walkthrough documentation
